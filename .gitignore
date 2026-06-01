@@ -1,0 +1,21 @@
+﻿# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Large files
+*.mp4
+*.webp
+*.jpg
+*.png
+*.zip
+*.db
+
+# Uploads and Outputs
+backend/uploads/
+backend/outputs/
+backend/road_damage.db
+
+# Build
+frontend/dist/
+frontend/.vite/
